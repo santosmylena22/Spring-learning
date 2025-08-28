@@ -1,0 +1,129 @@
+{
+	"info": {
+		"_postman_id": "b4eac1a5-cfc8-4035-b0fe-15e34ae9ad0f",
+		"name": "Api-Banco-Sangue",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "34734727",
+		"_collection_link": "https://residencia-5489.postman.co/workspace/residencia-Workspace~8c5ca959-b57a-439d-9184-cf8f9befc642/collection/34734727-b4eac1a5-cfc8-4035-b0fe-15e34ae9ad0f?action=share&source=collection_link&creator=34734727"
+	},
+	"item": [
+		{
+			"name": "AvaliacaoMedica",
+			"item": [
+				{
+					"name": "Avaliar-doador",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"doadorId\": 1,\r\n    \"peso\": 45,\r\n    \"altura\": 1.70,\r\n    \"temperatura\": 27,\r\n    \"pressaoSistolica\": 147,\r\n    \"pressaoDiastolica\": 17\r\n}\r\n\r\n",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:8080/avaliacao",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"avaliacao"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Doacao",
+			"item": [
+				{
+					"name": "Registrar-doocao",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n        \"doadorId\": 2,\r\n        \"volumeColetado\": 800,\r\n        \"responsavelTecnico\": \"Manuela\"\r\n    }\r\n",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:8080/doacao",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"doacao"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Doador",
+			"item": [
+				{
+					"name": "Cadastrar-Doador",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"nome\": \"Fernanda\",\r\n    \"cpf\": \"12314567890\", \r\n    \"telefone\": \"81988743183\",\r\n    \"dataNascimento\": \"2003-02-11\",  \r\n    \"peso\": 50,\r\n    \"sexo\": \"M\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:8080/doadores",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"doadores"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Listar-doadores",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/doadores",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"doadores"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		}
+	]
+}
